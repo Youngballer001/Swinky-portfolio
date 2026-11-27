@@ -1,0 +1,82 @@
+@media (max-width: 1100px) {
+  .container { width: min(100% - 40px, 980px); }
+  .nav-menu { gap: 16px; }
+  .hero-grid { grid-template-columns: 56% 44%; }
+  .portrait-frame { width: 390px; height: 570px; }
+  .philosophy-grid, .skills-grid { grid-template-columns: repeat(3, 1fr); }
+  .philosophy-card { min-height: 270px; }
+  .card-icon { margin-bottom: 24px; }
+  .values-grid { grid-template-columns: repeat(4, 1fr); }
+  .value-item { border-bottom: 1px solid var(--border); }
+}
+@media (max-width: 820px) {
+  .container { width: calc(100% - 32px); }
+  .section { padding: 82px 0; }
+  .navbar { height: 72px; }
+  .nav-toggle { display: block; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-menu { position: fixed; inset: 72px 16px auto; display: grid; gap: 0; padding: 14px; border-radius: 14px; background: var(--white); box-shadow: 0 18px 50px rgba(23,43,77,.16); opacity: 0; visibility: hidden; transform: translateY(-10px); transition: .25s; }
+  .nav-menu.open { opacity: 1; visibility: visible; transform: translateY(0); }
+  .nav-link { padding: 12px 10px; border-bottom: 1px solid var(--border); }
+  .nav-link::after { display: none; }
+  .nav-cta { margin-top: 12px; }
+  .hero, .hero-grid { min-height: auto; }
+  .hero-grid { grid-template-columns: 1fr; padding-top: 112px; }
+  .hero-copy { padding: 20px 0 32px; text-align: center; }
+  .hero-copy .eyebrow, .hero-actions, .professional-label { justify-content: center; }
+  .hero-description { margin-inline: auto; }
+  .hero-visual { height: 590px; }
+  .portrait-frame { width: 380px; height: 540px; }
+  .portrait-tag { left: 20px; }
+  .about-grid { grid-template-columns: 1fr; gap: 42px; }
+  .about-image { max-width: 480px; margin-inline: auto; }
+  .about-copy { padding: 0; }
+  .timeline::before { left: 29px; }
+  .timeline-item, .timeline-item:nth-child(even) { width: 100%; margin-left: 0; padding: 0 0 32px 74px; text-align: left; }
+  .timeline-marker, .timeline-item:nth-child(even) .timeline-marker { left: 0; right: auto; }
+  .philosophy-grid, .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .values-grid { grid-template-columns: repeat(3, 1fr); }
+  .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  html { scroll-padding-top: 72px; }
+  .container { width: calc(100% - 28px); }
+  .section { padding: 68px 0; }
+  .brand { font-size: 24px; }
+  .brand-mark { width: 38px; height: 38px; }
+  .hero-grid { padding-top: 96px; }
+  .hero h1 { font-size: 54px; }
+  .hero h2 { font-size: 29px; }
+  .hero-description { font-size: 15px; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .button { width: 100%; }
+  .professional-label { line-height: 1.8; }
+  .hero-visual { height: 470px; }
+  .portrait-frame { width: min(330px, calc(100% - 20px)); height: 430px; }
+  .portrait-frame::before { inset: 30px -10px -10px 10px; }
+  .portrait-accent { right: -8px; width: 70px; height: 70px; border-width: 12px; }
+  .portrait-tag { left: 8px; bottom: 24px; min-width: 190px; }
+  .section-heading h2, .contact-copy h2 { font-size: 44px; }
+  .about-image img { height: 430px; }
+  .image-caption { right: 10px; bottom: 14px; }
+  .about-card { grid-template-columns: 1fr; }
+  .timeline-card { padding: 22px; }
+  .philosophy-grid, .skills-grid { grid-template-columns: 1fr; }
+  .philosophy-card { min-height: 220px; }
+  .skill-card { min-height: 190px; }
+  .calling { min-height: 480px; }
+  .calling h2 { font-size: 44px; }
+  .calling p:last-child { font-size: 15px; }
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+  .value-item { border-bottom: 1px solid var(--border); }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-form-wrap { padding: 24px 18px; }
+  .form-status { display: block; margin: 10px 0 0; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { display: grid; gap: 8px; text-align: center; }
+  .closing-line { margin: 0; }
+  .back-to-top { right: 14px; bottom: 14px; }
+}
